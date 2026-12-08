@@ -63,14 +63,19 @@ Linuxサーバーの設計・構築・運用・保守を一通り経験し、実
 
 ```text
 linux-server-operations/
-├── README.md
 ├── .gitignore
+├── README.md
+└── docs/
+　　　 ├── architecture.md
+　　   ├── network-design.md
+       ├── server-design.md
+       └── design-decisions.md
 
 ```
 
 | ディレクトリ    | 管理する内容             |
 | --------------- | ------------------------ |
 | docs            | 設計情報・環境情報       |
-| setup           | サーバーの構築・設定手順 |
+
 
 
