@@ -10,7 +10,7 @@
 | ------------------ | ----------------------- |
 | ホストOS           | Windows 11              |
 | 仮想化ソフトウェア | Oracle VirtualBox       |
-| ゲストOS           | Ubuntu Server 24.04 LTS |
+| ゲストOS           | Ubuntu Server 26.04.1 LTS |
 
 ## 3. システム構成
 
@@ -18,20 +18,26 @@
 
 ```text
 Windows 11（ホストOS）
-        |
-        | VirtualBox
-        |
-        v
-Ubuntu Server 24.04 LTS（ゲストOS）
-        |
-        +-- SSH
-        |     +-- リモート管理
-        |
-        +-- UFW
-        |     +-- ファイアウォール
-        |
-        +-- Nginx
-              +-- Webページ公開
+       |
+       | VirtualBox
+       |
+       +--------------------------+
+       |                          |
+     NAT                    ホストオンリー
+       |                          |
+       |                          |
+   enp0s3                     enp0s8
+  10.0.2.15               192.168.56.10
+       |                          |
+       +------------+-------------+
+                    |
+             Ubuntu Server
+              26.04.1 LTS
+                    |
+          +---------+---------+
+          |         |         |
+         SSH       UFW      Nginx
+       TCP/22    Firewall   TCP/80
 ```
 
 ## 4. サーバーの役割
