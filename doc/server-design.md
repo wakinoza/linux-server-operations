@@ -8,7 +8,7 @@
 
 | 項目             | 設定値                  |
 | ---------------- | ----------------------- |
-| OS               | Ubuntu Server 24.04 LTS |
+| OS               | Ubuntu Server 26.04.1 LTS |
 | CPU              | 2 vCPU       |
 | CPUモデル              | Intel Core i5-14400F  |
 | メモリ割り当て | 4 GiB |
