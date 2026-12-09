@@ -65,17 +65,20 @@ Linuxサーバーの設計・構築・運用・保守を一通り経験し、実
 linux-server-operations/
 ├── .gitignore
 ├── README.md
-└── docs/
-　　　 ├── architecture.md
-　　   ├── network-design.md
-       ├── server-design.md
-       └── design-decisions.md
-
+├── docs/
+    ├── architecture.md
+    ├── network-design.md
+    ├── server-design.md
+    └── procedures/
+        └── apt-update.md
 ```
 
-| ディレクトリ    | 管理する内容             |
+| ディレクトリ・ファイル   | 管理する内容             |
 | --------------- | ------------------------ |
-| docs            | 設計情報・環境情報       |
+| architecture.mdファイル  | システム構成設計 |
+| network-design.mdファイル | ネットワーク設計  |
+| server-design.mdファイル  | サーバー設計  |
+| proceduresディレクトリ  | 作業手順書  |
 
 
 
